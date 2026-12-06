@@ -751,7 +751,28 @@ footer p {
     max-width: 850px;
     margin: 30px auto;
 }
+#trailer {
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+    margin: 0 auto !important;
+}
 
+#trailer h2,
+#trailer p {
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+#trailer video {
+    display: block !important;
+    width: 80% !important;
+    max-width: 850px;
+    margin: 30px auto !important;
+}
 
 
 
