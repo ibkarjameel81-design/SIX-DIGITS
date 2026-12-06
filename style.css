@@ -262,49 +262,7 @@ nav a:hover {
     }
 }
 
-    width: 4%;
-    color: #00ff66;
-    font-family: monospace;
-    font-size: 20px;
-    font-weight: bold;
-    line-height: 25px;
-    writing-mode: vertical-rl;
-    letter-spacing: 2px;
-    text-shadow: 0 0 8px #00ff66;
-    opacity: 0.65;
-    animation: falling 4s linear infinite;
-}
-
-.matrix span:nth-child(2) { animation-delay: -1s; }
-.matrix span:nth-child(3) { animation-delay: -2s; }
-.matrix span:nth-child(4) { animation-delay: -3s; }
-.matrix span:nth-child(5) { animation-delay: -1.5s; }
-.matrix span:nth-child(6) { animation-delay: -2.5s; }
-.matrix span:nth-child(7) { animation-delay: -0.5s; }
-.matrix span:nth-child(8) { animation-delay: -3.5s; }
-
-@keyframes falling {
-    from { transform: translateY(-100%); }
-    to { transform: translateY(100vh); }
-}
-
-    color: #00ff66;
-    font-family: monospace;
-    font-size: 22px;
-    font-weight: bold;
-    writing-mode: vertical-rl;
-    text-shadow: 0 0 8px #00ff66;
-    opacity: 0.55;
-    animation: falling 5s linear infinite;
-}
-
-.matrix span:nth-child(2) { animation-delay: -2s; }
-.matrix span:nth-child(3) { animation-delay: -4s; }
-.matrix span:nth-child(4) { animation-delay: -1s; }
-.matrix span:nth-child(5) { animation-delay: -3s; }
-.matrix span:nth-child(6) { animation-delay: -5s; }
-.matrix span:nth-child(7) { animation-delay: -2.5s; }
-.matrix span:nth-child(8) { animation-delay: -1.5s; }
+     
 
 @keyframes falling {
     from {
@@ -459,7 +417,7 @@ nav a:hover {
     margin-top: 20px;
     text-align: center;
 }
-}
+
 /* POSTER HEADING */
 
 #poster {
@@ -746,6 +704,29 @@ footer p {
         padding: 50px 5%;
     }
 
+}
+#trailer {
+    text-align: center;
+    padding: 80px 10%;
+}
+
+#trailer h2 {
+    color: #00ff66;
+    text-shadow: 0 0 10px #00ff66;
+}
+
+#trailer p {
+    color: #aaa;
+    margin: 20px;
+}
+
+#trailer video {
+    display: block;
+    margin: 30px auto;
+    max-width: 100%;
+    border: 2px solid #00ff66;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #00ff66;
 }
 
 
